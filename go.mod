@@ -1,4 +1,4 @@
-module xray-exporter
+module github.com/compassvpn/xray-exporter
 
 go 1.26.0
 

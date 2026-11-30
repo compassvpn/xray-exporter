@@ -83,7 +83,7 @@ jobs:
         mkdir -p dist
         BINARY="xray-exporter-${{ matrix.goos }}-${{ matrix.goarch }}"
 
-        go build -ldflags="-s -w -X main.buildCommit=${{ github.sha }} -X main.buildDate=$(date -u +%Y-%m-%dT%H:%M:%SZ) -X main.buildVersion=${VERSION}" -o "dist/${BINARY}" .
+        go build -ldflags="-s -w -X github.com/compassvpn/xray-exporter/app.buildCommit=${{ github.sha }} -X github.com/compassvpn/xray-exporter/app.buildDate=$(date -u +%Y-%m-%dT%H:%M:%SZ) -X github.com/compassvpn/xray-exporter/app.buildVersion=${VERSION}" -o "dist/${BINARY}" .
         
         # Make binary executable
         chmod +x "dist/${BINARY}"
