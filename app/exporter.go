@@ -1,4 +1,4 @@
-package main
+package app
 
 import (
 	"cmp"
@@ -16,8 +16,8 @@ import (
 
 	"github.com/xtls/xray-core/app/stats/command"
 
-	"xray-exporter/internal/geoip"
-	"xray-exporter/internal/logparser"
+	"github.com/compassvpn/xray-exporter/internal/geoip"
+	"github.com/compassvpn/xray-exporter/internal/logparser"
 )
 
 const DefaultLogTimeWindowMinutes = 5

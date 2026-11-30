@@ -19,7 +19,7 @@ import (
 	"github.com/sirupsen/logrus"
 	"golang.org/x/net/publicsuffix"
 
-	"xray-exporter/internal/geoip"
+	"github.com/compassvpn/xray-exporter/internal/geoip"
 )
 
 // Cardinality limits: only the top-N keys per metric are exported.
